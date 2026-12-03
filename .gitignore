@@ -1,0 +1,27 @@
+# Python
+.venv/
+**/.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Node.js and Next.js
+node_modules/
+**/node_modules/
+.next/
+**/.next/
+out/
+build/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Generated files
+.DS_Store
+Thumbs.db
+
+# Backup of previous frontend Git repository
+frontend_git_backup/
