@@ -318,7 +318,7 @@ export default function ChicagoMap({ mode }: ChicagoMapProps) {
     map.on("load", () => {
       map.addSource("chicago-tracts", {
         type: "geojson",
-        data: "/data/chicago_housing_tracts_categorized.geojson",
+        data: "/bivariate_four_bins/data/chicago_housing_tracts_categorized.geojson",
       });
 
       const fillColor =

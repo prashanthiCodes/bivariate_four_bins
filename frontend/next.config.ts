@@ -1,15 +1,21 @@
 
+
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  output: "export",
+  basePath: "/bivariate_four_bins",
+  trailingSlash: true,
+
+  images: {
+    unoptimized: true,
+  },
+
   devIndicators: false,
 
   experimental: {
     agentFeedback: true,
   },
-
-  cacheComponents: true,
-  partialPrefetching: true,
 
   turbopack: {
     rules: {
